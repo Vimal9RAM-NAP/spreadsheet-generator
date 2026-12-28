@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo-banner.png" alt="ActiveTabs — Parse, Process, Organize" width="100%">
+  <img src="assets/logo-banner8.png" alt="ActiveTabs — Parse, Process, Organize" width="100%">
 </div>
 
 <p>
