@@ -1,4 +1,6 @@
-# ActiveTabs
+<div align="center">
+  <img src="assets/logo-banner.png" alt="ActiveTabs — Parse, Process, Organize" width="100%">
+</div>
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
@@ -67,7 +69,7 @@ cd ActiveTabs
 
 Open `index.html` in your browser.
 
-The project uses CDN-hosted dependencies, so an internet connection is required to load those libraries.
+*The project uses CDN-hosted dependencies, so an internet connection is required to load those libraries.*
 
 ## Project Structure
 
